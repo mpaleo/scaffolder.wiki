@@ -3,7 +3,7 @@ After you published the package files with:
 ```bash
 ./artisan vendor:publish --provider="Scaffolder\ScaffolderServiceProvider"
 ```
-Check out the `{laravel-root}/scaffolder-config` directory. The file `app.json` contains global settings about scaffolder, also you will get some demo files for models.
+Check out the `{laravel-root}/scaffolder-config` directory. The `app.json` file contains global settings about scaffolder, also you will get some demo files for models.
 
 Relevant contents `app.json`:
 
