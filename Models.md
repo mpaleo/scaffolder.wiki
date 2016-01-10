@@ -11,6 +11,7 @@ Example of controls currently supported:
 * text
 * number
 * textarea
+* date
 * select:['value-1' => 'label-1', 'value-2' => 'label-2']
 * selectRange:4:8
 * checkbox
