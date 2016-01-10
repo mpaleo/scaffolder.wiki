@@ -17,10 +17,6 @@ Example of controls currently supported:
 * checkbox
 * radio:value-1:value-2
 
-#### External docs
-* [Materialize](http://materializecss.com/forms.html)
-* [Datepicker](http://amsul.ca/pickadate.js/date/)
-
 ### Column type (Schema)
 Here you can use the types defined by laravel, like `integer`, `string` and so on. Check out the list of all the [column types](http://laravel.com/docs/5.1/migrations#writing-migrations).
 
