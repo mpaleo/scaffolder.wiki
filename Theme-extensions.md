@@ -1,13 +1,10 @@
 ### Compilation order
 1. Model compiler (For each model)
     1. Compile
-    2. Run theme extension
 2. Controller compiler (For each model)
     1. Compile
-    2. Run theme extension
 3. Migration compiler (For each model)
     1. Compile
-    2. Run theme extension
 4. Index view compiler (For each model)
     1. Compile
     2. Run theme extension
