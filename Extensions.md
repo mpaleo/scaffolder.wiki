@@ -1,17 +1,19 @@
 ### Compilation pipeline
 ```bash
-1.  Model compiler [for each model] (compile > run extensions)
-2.  Controller compiler [for each model] (compile > run extensions)
-3.  Migration compiler [for each model] (compile > run extensions)
-4.  Index view compiler [for each model] (compile > run theme extension > run extensions)
-5.  Create view compiler [for each model] (compile > run theme extension > run extensions)
-6.  Edit view compiler [for each model] (compile > run theme extension > run extensions)
+1.  Model compiler (compile > run extensions) *
+2.  Controller compiler (compile > run extensions) *
+3.  Migration compiler (compile > run extensions) *
+4.  Index view compiler (compile > run theme extension > run extensions) *
+5.  Create view compiler (compile > run theme extension > run extensions) *
+6.  Edit view compiler (compile > run theme extension > run extensions) *
 7.  Page layout compiler (compile > run theme extension > run extensions)
 8.  Create layout compiler (compile > run theme extension > run extensions)
 9.  Edit layout compiler (compile > run theme extension > run extensions)
 10. Dashboard view compiler (compile > run theme extension > run extensions)
 11. Welcome view compiler (compile > run theme extension > run extensions)
 12. Login view compiler (compile > run theme extension > run extensions)
+
+# For each model = *
 ```
 
 ### Theme extension
