@@ -1,49 +1,18 @@
-### Compilation order
-1. Model compiler (For each model)
-    1. Compile
-    2. Run extensions
-2. Controller compiler (For each model)
-    1. Compile
-    2. Run extensions
-3. Migration compiler (For each model)
-    1. Compile
-    2. Run extensions
-4. Index view compiler (For each model)
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-5. Create view compiler (For each model)
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-6. Edit view compiler (For each model)
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-7. Page layout compiler
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-8. Create layout compiler
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-9. Edit layout compiler
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-10. Dashboard view compiler
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-11. Welcome view compiler
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
-12. Login view compiler
-    1. Compile
-    2. Run theme extension
-    3. Run extensions
+### Compilation pipeline
+```bash
+1.  Model compiler [for each model] (compile > run extensions)
+2.  Controller compiler [for each model] (compile > run extensions)
+3.  Migration compiler [for each model] (compile > run extensions)
+4.  Index view compiler [for each model] (compile > run theme extension > run extensions)
+5.  Create view compiler [for each model] (compile > run theme extension > run extensions)
+6.  Edit view compiler [for each model] (compile > run theme extension > run extensions)
+7.  Page layout compiler (compile > run theme extension > run extensions)
+8.  Create layout compiler (compile > run theme extension > run extensions)
+9.  Edit layout compiler (compile > run theme extension > run extensions)
+10. Dashboard view compiler (compile > run theme extension > run extensions)
+11. Welcome view compiler (compile > run theme extension > run extensions)
+12. Login view compiler (compile > run theme extension > run extensions)
+```
 
 ### Theme extension
 [mpaleo/scaffolder-theme-material](https://github.com/mpaleo/scaffolder-theme-material) already provides the basis to implement extensions. By default it returns the compiled stub as is, but you can hook up there and make the changes you want.
