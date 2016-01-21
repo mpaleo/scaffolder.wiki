@@ -31,12 +31,19 @@ public function runAfterWelcomeViewIsCompiled($compiledStub, $scaffolderConfig)
 
 You could also add more functionalities to the generator using views. The theme must [tag](https://github.com/mpaleo/scaffolder-theme-material/blob/abe0578f110166e6722054d2e491d205a4397cdb/src/ScaffolderTheme/ScaffolderThemeServiceProvider.php#L21) the extension [views](https://github.com/mpaleo/scaffolder-theme-material/blob/master/resources/extension-views/extension.blade.php) using the `scaffolder.theme.extension` tag. For instance, you can add more fields to the scaffolderConfig, and use them in the desired extension.
 
-### Extensions
-Besides of the theme extensions, you can use extensions that are not necessarily related to theme implementations. These extensions works in the same way as the theme extensions, but have a little more of flexibility.  
+
 Requirements:
-+ The extension must implement `Scaffolder\Support\Contracts\ScaffolderExtensionInterface`
-+ The view must be tagged with `scaffolder.extension`
-+ The instance must be tagged with `scaffolder.extension`
+- The theme extension must implement `Scaffolder\Support\Contracts\ScaffolderThemeExtensionInterface`
+- (Optional) The view or views must be tagged with `scaffolder.theme.extension`
+
+### Extensions
+Besides of the theme extensions, you can use extensions that are not necessarily related to theme implementations. These extensions works in the same way as the theme extensions, but have a little more of flexibility.
+
+
+Requirements:
+- The extension must implement `Scaffolder\Support\Contracts\ScaffolderExtensionInterface`
+- The instance must be tagged with `scaffolder.extension`
+- (Optional) The view or views must be tagged with `scaffolder.extension`
  
 [Try it out!](https://github.com/mpaleo/scaffolder-extension)
 
